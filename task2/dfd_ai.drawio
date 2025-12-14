@@ -1,0 +1,42 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Page-1" id="nMYCafcLUBf-cUi3yDSF">
+    <mxGraphModel dx="1106" dy="796" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3KBnxAshRNQVDpCxK786-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="3KBnxAshRNQVDpCxK786-2" target="3KBnxAshRNQVDpCxK786-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3KBnxAshRNQVDpCxK786-2" value="Мед сотрудник" style="html=1;dashed=0;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="40" y="185" width="100" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="3KBnxAshRNQVDpCxK786-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="3KBnxAshRNQVDpCxK786-5" target="3KBnxAshRNQVDpCxK786-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3KBnxAshRNQVDpCxK786-5" value="Занесение мед. данных в систему" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="210" y="160" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="3KBnxAshRNQVDpCxK786-6" value="Lakehouse" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;" vertex="1" parent="1">
+          <mxGeometry x="570" y="195" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3KBnxAshRNQVDpCxK786-7" value="Data Flow для AI" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="230" y="70" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3KBnxAshRNQVDpCxK786-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="3KBnxAshRNQVDpCxK786-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="675" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3KBnxAshRNQVDpCxK786-8" value="Обучение ИИ" style="shape=ellipse;html=1;dashed=0;whiteSpace=wrap;perimeter=ellipsePerimeter;" vertex="1" parent="1">
+          <mxGeometry x="765" y="160" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="3KBnxAshRNQVDpCxK786-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="3KBnxAshRNQVDpCxK786-10" target="3KBnxAshRNQVDpCxK786-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3KBnxAshRNQVDpCxK786-10" value="Скорытие чувствительной информации и анонимизация" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="1">
+          <mxGeometry x="400" y="165" width="90" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
